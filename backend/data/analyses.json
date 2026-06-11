@@ -1,0 +1,218 @@
+[
+  {
+    "text": "The movie was not that good.",
+    "timestamp": "2026-05-21T14:19:39.226920Z",
+    "processing_time_ms": 7261,
+    "sentiment": {
+      "label": "NEGATIVE",
+      "score": 0.9998
+    },
+    "emotions": [
+      {
+        "label": "sadness",
+        "score": 0.5486
+      },
+      {
+        "label": "anxiety",
+        "score": 0.4154
+      },
+      {
+        "label": "anger",
+        "score": 0.017
+      },
+      {
+        "label": "fear",
+        "score": 0.0112
+      },
+      {
+        "label": "joy",
+        "score": 0.0077
+      },
+      {
+        "label": "love",
+        "score": 0.0
+      }
+    ],
+    "top_emotion": "sadness",
+    "intent": [
+      {
+        "label": "motivation needed",
+        "score": 0.3238
+      },
+      {
+        "label": "relationship issue",
+        "score": 0.2247
+      },
+      {
+        "label": "loneliness",
+        "score": 0.1725
+      },
+      {
+        "label": "career stress",
+        "score": 0.1104
+      },
+      {
+        "label": "mental health support",
+        "score": 0.088
+      },
+      {
+        "label": "academic pressure",
+        "score": 0.0807
+      }
+    ],
+    "top_intent": "motivation needed",
+    "toxicity": {
+      "label": "TOXIC",
+      "score": 0.001
+    },
+    "risk": {
+      "level": "LOW",
+      "score": 0.15,
+      "reason": "Mild concerns, no immediate risk indicators."
+    }
+  },
+  {
+    "text": "Movie is good",
+    "timestamp": "2026-05-25T05:57:17.242876Z",
+    "processing_time_ms": 8413,
+    "sentiment": {
+      "label": "POSITIVE",
+      "score": 0.9999
+    },
+    "emotions": [
+      {
+        "label": "joy",
+        "score": 0.9529
+      },
+      {
+        "label": "anxiety",
+        "score": 0.0285
+      },
+      {
+        "label": "sadness",
+        "score": 0.0154
+      },
+      {
+        "label": "anger",
+        "score": 0.0023
+      },
+      {
+        "label": "fear",
+        "score": 0.001
+      },
+      {
+        "label": "love",
+        "score": 0.0
+      }
+    ],
+    "top_emotion": "joy",
+    "intent": [
+      {
+        "label": "motivation needed",
+        "score": 0.5306
+      },
+      {
+        "label": "career stress",
+        "score": 0.1278
+      },
+      {
+        "label": "academic pressure",
+        "score": 0.0955
+      },
+      {
+        "label": "relationship issue",
+        "score": 0.0924
+      },
+      {
+        "label": "mental health support",
+        "score": 0.0917
+      },
+      {
+        "label": "loneliness",
+        "score": 0.062
+      }
+    ],
+    "top_intent": "motivation needed",
+    "toxicity": {
+      "label": "TOXIC",
+      "score": 0.0007
+    },
+    "risk": {
+      "level": "LOW",
+      "score": 0.0,
+      "reason": "Positive or neutral emotional state detected."
+    }
+  },
+  {
+    "text": "Today i am at my most fresh feeling,  because i sleep for 8 hour affter so long and i make my thought free for today to mot interupt my freeness",
+    "timestamp": "2026-05-25T06:01:02.374961Z",
+    "processing_time_ms": 1264,
+    "sentiment": {
+      "label": "POSITIVE",
+      "score": 0.931
+    },
+    "emotions": [
+      {
+        "label": "joy",
+        "score": 0.9899
+      },
+      {
+        "label": "sadness",
+        "score": 0.0045
+      },
+      {
+        "label": "anxiety",
+        "score": 0.0043
+      },
+      {
+        "label": "anger",
+        "score": 0.0009
+      },
+      {
+        "label": "fear",
+        "score": 0.0004
+      },
+      {
+        "label": "love",
+        "score": 0.0
+      }
+    ],
+    "top_emotion": "joy",
+    "intent": [
+      {
+        "label": "mental health support",
+        "score": 0.3622
+      },
+      {
+        "label": "motivation needed",
+        "score": 0.3457
+      },
+      {
+        "label": "relationship issue",
+        "score": 0.1199
+      },
+      {
+        "label": "loneliness",
+        "score": 0.0855
+      },
+      {
+        "label": "career stress",
+        "score": 0.0492
+      },
+      {
+        "label": "academic pressure",
+        "score": 0.0375
+      }
+    ],
+    "top_intent": "mental health support",
+    "toxicity": {
+      "label": "TOXIC",
+      "score": 0.0017
+    },
+    "risk": {
+      "level": "LOW",
+      "score": 0.0,
+      "reason": "Positive or neutral emotional state detected."
+    }
+  }
+]
